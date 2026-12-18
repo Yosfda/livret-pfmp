@@ -2,8 +2,8 @@
 
 Livrets en ligne pour le suivi des périodes de formation en milieu professionnel (PFMP) du **Lycée Saint François d’Assise** :
 
-- **CAP Maintenance des véhicules** : `/cap/`
-- **Bac Pro Maintenance des véhicules** : `/bacpro/`
+- **CAP Maintenance des véhicules** : `cap.html`
+- **Bac Pro Maintenance des véhicules** : `bacpro.html`
 
 Adresse du site (une fois GitHub Pages activé) : `https://VOTRE-PSEUDO.github.io/livret-pfmp/`
 
@@ -23,14 +23,14 @@ Chaque livret est une page web autonome (un seul fichier HTML, sans serveur ni b
 ## Structure
 
 ```
-index.html        page d’accueil (choix du livret)
-cap/index.html    livret CAP
-bacpro/index.html livret Bac Pro
+index.html    page d’accueil (choix du livret)
+cap.html      livret CAP
+bacpro.html   livret Bac Pro
 ```
 
 ## Mettre à jour un livret
 
-Remplacer le fichier `index.html` du dossier concerné (Add file > Upload files, même nom de fichier), puis valider (Commit). Le site se met à jour en quelques minutes.
+Remplacer le fichier concerné (`cap.html` ou `bacpro.html`) (Add file > Upload files, même nom de fichier), puis valider (Commit). Le site se met à jour en quelques minutes.
 
 ## Droits
 
